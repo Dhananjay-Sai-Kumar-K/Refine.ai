@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn[standard]
+temporalio
+pydantic
+python-dotenv
+# AI / ML
+torch
+torchaudio
+torchvision
+numpy
+scipy
+# File Processing
+ffmpeg-python
+boto3
